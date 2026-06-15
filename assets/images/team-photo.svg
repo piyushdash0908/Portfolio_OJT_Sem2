@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000">
+    <rect width="900" height="1000" fill="#eef5ff"/>
+    <rect x="0" y="0" width="900" height="1000" fill="#d8e7fb"/>
+    <circle cx="450" cy="260" r="155" fill="#0b2d5c"/>
+    <circle cx="250" cy="380" r="115" fill="#315f9c"/>
+    <circle cx="650" cy="380" r="115" fill="#315f9c"/>
+    <circle cx="190" cy="610" r="95" fill="#6f95ca"/>
+    <circle cx="450" cy="610" r="120" fill="#143f78"/>
+    <circle cx="710" cy="610" r="95" fill="#6f95ca"/>
+    <path d="M90 1000C120 790 270 700 450 700C630 700 780 790 810 1000H90Z" fill="#0b2d5c"/>
+    <path d="M0 1000C30 810 135 725 250 725C365 725 470 810 500 1000H0Z" fill="#315f9c"/>
+    <path d="M400 1000C430 810 535 725 650 725C765 725 870 810 900 1000H400Z" fill="#315f9c"/>
+    <text x="450" y="925" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="middle">TEAM PHOTO</text>
+</svg>

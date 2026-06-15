@@ -1,0 +1,188 @@
+@media (max-width: 767px) {
+    .navbar {
+        align-items: center;
+        padding: 18px;
+        position: relative;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .logo-mark {
+        font-size: 22px;
+        height: 30px;
+        width: 30px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    /* Mobile Pill Menu Layout */
+    .nav-menu.glass-menu {
+        border-radius: 16px; 
+        display: none;
+        flex-direction: column;
+        gap: 18px;
+        left: 18px;
+        padding: 24px;
+        position: absolute;
+        right: 18px;
+        top: 75px;
+    }
+
+    .nav-menu.glass-menu.show-menu {
+        display: flex;
+    }
+
+    .nav-link {
+        padding-bottom: 8px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .nav-link.active::after {
+        display: none; 
+    }
+
+    .nav-controls {
+        gap: 12px;
+    }
+
+    /* Restored Hero Mobile Layout */
+    .hero {
+        min-height: auto;
+        padding: 52px 18px 0;
+    }
+
+    .hero-bg {
+        font-size: 84px;
+        right: auto;
+        top: 140px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero-text {
+        padding-top: 0;
+    }
+
+    .hero-small {
+        font-size: 15px;
+        letter-spacing: 7px;
+    }
+
+    .team-name {
+        font-size: 46px;
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-desc {
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+        gap: 14px;
+    }
+
+    .btn {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .hero-photo {
+        min-height: 330px;
+    }
+
+    .hero-image {
+        max-height: 330px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        padding: 28px 18px;
+    }
+
+    .stat-card {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+        justify-content: flex-start;
+        padding: 24px 34px;
+    }
+
+    .stat-card:first-child {
+        border-top: none;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .navbar {
+        padding: 24px 30px;
+    }
+
+    .glass-menu {
+        gap: 20px;
+        padding: 10px 24px;
+    }
+
+    .hero {
+        padding: 56px 30px 0;
+    }
+
+    .hero-bg {
+        font-size: 120px;
+        right: 2%;
+    }
+
+    .hero-content {
+        grid-template-columns: 46% 54%;
+    }
+
+    .team-name {
+        font-size: 54px;
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-desc {
+        font-size: 17px;
+    }
+
+    .hero-photo {
+        min-height: 500px;
+    }
+
+    .hero-image {
+        max-height: 470px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 34px 30px;
+    }
+
+    .stat-card {
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+        justify-content: flex-start;
+        padding: 24px 50px;
+    }
+
+    .stat-card:first-child,
+    .stat-card:nth-child(2) {
+        border-top: none;
+    }
+
+    .stat-card:nth-child(3) {
+        border-left: none;
+    }
+}

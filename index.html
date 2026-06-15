@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Agency Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-mark">N</span>
+                <span>TEAM 14</span>
+            </a>
+
+            <div class="nav-menu glass-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch dark or light mode">
+                    <span class="theme-icon">☀</span>
+                    <span class="theme-track">
+                        <span class="theme-dot"></span>
+                    </span>
+                    <span class="theme-icon">☾</span>
+                </button>
+                
+                <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p class="hero-bg">14</p>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-small">WE ARE</p>
+                    <h1 class="team-name">TEAM <span>14</span></h1>
+                    <h2 class="hero-title">Building Modern JavaScript Solutions</h2>
+                    <div class="line"></div>
+                    <p class="hero-desc">
+                        A team of 6 passionate developers crafting powerful web applications using pure HTML, CSS & JavaScript.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary-btn">
+                            Explore Projects
+                            <span class="btn-icon">&rarr;</span>
+                        </a>
+                        <a href="#projects" class="btn secondary-btn">
+                            View Our Work
+                            <span class="btn-icon">&#8599;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-photo">
+                    <img src="assets/images/team-photo.png" alt="Team members" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span class="stat-icon">&lt;/&gt;</span>
+                <h3>6</h3>
+                <p>Developers</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">&#10020;</span>
+                <h3>6</h3>
+                <p>Projects</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">&gt;_</span>
+                <h3>10K+</h3>
+                <p>Lines of Code</p>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">&#128640;</span>
+                <h3>100%</h3>
+                <p>Dedication</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/theme.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
