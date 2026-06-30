@@ -50,76 +50,79 @@
         gap: 12px;
     }
 
-    /* Restored Hero Mobile Layout */
-    .hero {
-        min-height: auto;
-        padding: 52px 18px 0;
+    /* --- Mobile Team Layout --- */
+    .team {
+        padding: 60px 18px;
     }
 
-    .hero-bg {
-        font-size: 84px;
-        right: auto;
-        top: 140px;
+    .team-title {
+        font-size: 32px;
     }
 
-    .hero-content {
-        grid-template-columns: 1fr;
-        min-height: auto;
+    .team-grid {
+        grid-template-columns: 1fr; /* 1 card per row */
+        gap: 24px;
     }
 
-    .hero-text {
-        padding-top: 0;
+    .card-top {
+        flex-direction: column;
+        text-align: center;
     }
 
-    .hero-small {
-        font-size: 15px;
-        letter-spacing: 7px;
-    }
-
-    .team-name {
-        font-size: 46px;
-    }
-
-    .hero-title {
-        font-size: 30px;
-    }
-
-    .hero-desc {
-        font-size: 16px;
-        margin-bottom: 28px;
-    }
-
-    .hero-buttons {
-        gap: 14px;
-    }
-
-    .btn {
+    .skills {
         justify-content: center;
+    }
+
+    .github-link {
+        text-align: center;
         width: 100%;
+        display: block;
+        margin-top: 10px;
     }
 
-    .hero-photo {
-        min-height: 330px;
+    /* --- Mobile Projects Layout --- */
+    .projects {
+        padding: 60px 18px;
     }
 
-    .hero-image {
-        max-height: 330px;
+    .project-grid {
+        grid-template-columns: 1fr; /* 1 card per row */
+        gap: 24px;
     }
 
-    .stats {
+    /* --- Mobile Contact & Footer Layout --- */
+    .contact {
+        padding: 60px 18px;
+    }
+
+    .contact-grid, .footer-container {
         grid-template-columns: 1fr;
-        padding: 28px 18px;
+        gap: 40px;
     }
 
-    .stat-card {
-        border-left: none;
-        border-top: 1px solid rgba(255, 255, 255, 0.18);
-        justify-content: flex-start;
-        padding: 24px 34px;
+    .form-row {
+        flex-direction: column;
     }
 
-    .stat-card:first-child {
-        border-top: none;
+    .contact-title, .footer-title {
+        font-size: 32px;
+    }
+
+    .footer-container {
+        padding: 50px 18px;
+    }
+
+    .footer-bottom {
+        padding: 30px 18px;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-copyright {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
     }
 }
 
@@ -133,56 +136,43 @@
         padding: 10px 24px;
     }
 
-    .hero {
-        padding: 56px 30px 0;
+    /* --- Tablet Team Layout --- */
+    .team {
+        padding: 80px 30px;
     }
 
-    .hero-bg {
-        font-size: 120px;
-        right: 2%;
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+        gap: 24px;
     }
 
-    .hero-content {
-        grid-template-columns: 46% 54%;
+    /* --- Tablet Projects Layout --- */
+    .projects {
+        padding: 80px 30px;
     }
 
-    .team-name {
-        font-size: 54px;
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+        gap: 24px;
     }
 
-    .hero-title {
-        font-size: 30px;
-    }
-
-    .hero-desc {
-        font-size: 17px;
-    }
-
-    .hero-photo {
-        min-height: 500px;
-    }
-
-    .hero-image {
-        max-height: 470px;
-    }
-
-    .stats {
+    /* --- Tablet Contact & Footer Layout --- */
+    .contact-grid, .footer-container {
         grid-template-columns: repeat(2, 1fr);
-        padding: 34px 30px;
     }
-
-    .stat-card {
-        border-top: 1px solid rgba(255, 255, 255, 0.18);
-        justify-content: flex-start;
-        padding: 24px 50px;
+    
+    .footer-container {
+        padding: 60px 30px;
     }
-
-    .stat-card:first-child,
-    .stat-card:nth-child(2) {
-        border-top: none;
+    
+    .footer-bottom {
+        padding: 30px;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
     }
-
-    .stat-card:nth-child(3) {
-        border-left: none;
+    
+    .footer-copyright {
+        justify-content: center;
     }
 }

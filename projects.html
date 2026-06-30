@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Team 14 Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css?v=4">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ANTI-FLASH SCRIPT: Checks theme before the page paints -->
+    <script>
+        if (localStorage.getItem("portfolioTheme") === "dark") {
+            document.body.classList.add("dark-mode");
+        }
+    </script>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">N</span>
+                <span>TEAM 14</span>
+            </a>
+            
+            <div class="nav-menu glass-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-controls">
+                <button class="theme-btn" id="themeBtn" type="button">
+                    🌙 Dark Mode
+                </button>
+                
+                <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects">
+            <div class="projects-header">
+                <p class="section-label">OUR WORK</p>
+                <h2 class="section-title">Projects We're <span class="blue-text">Proud Of</span></h2>
+            </div>
+
+            <div class="project-grid" id="projectGrid">
+                
+                <div class="project-card" data-category="portfolio">
+                    <div class="project-image">
+                        <img src="./assets/Project Images/Portfolio.png" alt="Team Agency Portfolio" class="real-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>1. Team Agency Portfolio</h3>
+                        <p>A portfolio showcasing team members, project links, theme toggle and contact form.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="quiz">
+                    <div class="project-image">
+                        <img src="./assets/Project Images/Quiz.png" alt="Interactive Quiz App" class="real-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>2. Interactive Quiz App</h3>
+                        <p>A multiple-choice quiz with score tracking, state management and instant feedback.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://ojtp.vercel.app/" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="tracker">
+                    <div class="project-image">
+                        <img src="./assets/Project Images/ExpenseTracker.png" alt="Expense Tracker" class="real-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>3. Expense Tracker</h3>
+                        <p>Track income and expenses with full CRUD operations and localStorage persistence.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://anonymous8ms.github.io/Expense-tracker-/" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="news">
+                    <div class="project-image">
+                        <img src="./assets/Project Images/quiz.png" alt="Live News Feed" class="real-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>4. Live News Feed</h3>
+                        <p>Fetch live news with search, category filters, loading states and error handling.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://interactive-quiz-app-bay.vercel.app/" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="github">
+                    <div class="project-image">
+                        <img src="./assets/Project Images/GitHub_Explorer.png" alt="GitHub Developer Explorer" class="real-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>5. GitHub Developer Explorer</h3>
+                        <p>Explore GitHub users, repositories and profile statistics using GitHub APIs.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://git-explorer-ojt-project-sem2.vercel.app/" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kanban">
+                    <div class="project-image">
+                        <img src="./assets/Project Images/Simple Kanban Board.jpg" alt="Kanban Task Board" class="real-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>6. Kanban Task Board</h3>
+                        <p>A task board with To Do, In Progress and Done columns using drag and drop.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://kanban-pi-liart.vercel.app/" class="view-link">View Project &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="fixed-footer">
+        <p>&copy; 2025 <span class="blue-text">Team 14</span>. All rights reserved. <span class="blue-text">♥</span></p>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

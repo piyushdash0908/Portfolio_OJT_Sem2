@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Team 14</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- ANTI-FLASH SCRIPT: Checks theme before the page paints -->
+    <script>
+        if (localStorage.getItem("portfolioTheme") === "dark") {
+            document.body.classList.add("dark-mode");
+        }
+    </script>
+
+    <header class="header">
+        <!-- The rest of your navbar code... -->
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">N</span>
+                <span>TEAM 14</span>
+            </a>
+
+            <div class="nav-menu glass-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-btn" id="themeBtn" type="button">
+                    🌙 Dark Mode
+                </button>
+                
+                <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact">
+            <div class="contact-header">
+                <p class="contact-label">CONTACT US</p>
+                <h2 class="contact-title">Let's Build Something <span class="blue-text">Together</span></h2>
+                <p class="contact-subtitle">Have questions, ideas, or feedback? We'd love to hear from you.</p>
+            </div>
+
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <div class="info-card">
+                        <span class="info-icon">✉</span>
+                        <div class="info-details">
+                            <h3>Email</h3>
+                            <p>team14@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="info-icon">☎</span>
+                        <div class="info-details">
+                            <h3>Phone</h3>
+                            <p>+91 XXXXX XXXXX</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="info-icon">📍</span>
+                        <div class="info-details">
+                            <h3>Location</h3>
+                            <p>India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="info-icon">⏱</span>
+                        <div class="info-details">
+                            <h3>Working Hours</h3>
+                            <p>Mon - Fri<br>9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="input-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe">
+                            <p class="error-msg name-error">⚠ Name cannot be empty</p>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="text" id="email" placeholder="john@example.com">
+                            <p class="error-msg email-error">⚠ Please enter a valid email containing '@'</p>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="How can we help you?">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                            <p class="error-msg message-error">⚠ Message cannot be empty</p>
+                        </div>
+
+                        <div class="success-msg" id="successMsg">✓ Message sent successfully!</div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="fixed-footer">
+        <p>&copy; 2025 <span class="blue-text">Team 14</span>. All rights reserved. <span class="blue-text">♥</span></p>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

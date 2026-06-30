@@ -1,29 +1,33 @@
-// getting the theme button from the page
-var themeBtn = document.getElementById("themeBtn");
+// Get the theme button
+const themeBtn = document.getElementById("themeBtn");
 
-// getting the saved theme from browser storage
-var savedTheme = localStorage.getItem("portfolioTheme");
+// Set your default state
+let isDark = false;
 
-// keeping the current theme name in a simple variable
-var currentTheme = "light";
-
-// checking if the saved theme is dark
-if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-    currentTheme = "dark";
+// 1. Check the browser memory when the page loads
+if (localStorage.getItem("portfolioTheme") === "dark") {
+    isDark = true;
+    themeBtn.innerText = "🌞 Light Mode";
+} else {
+    isDark = false;
+    themeBtn.innerText = "🌙 Dark Mode";
 }
 
-// when user clicks the theme button
-themeBtn.addEventListener("click", function () {
-    // switch dark mode on or off
-    document.body.classList.toggle("dark-mode");
+// 2. Your click listener and boolean toggle logic
+themeBtn.addEventListener("click", function() {
+    
+    // Flip the state (true becomes false, false becomes true)
+    isDark = !isDark;
 
-    // save the new theme after the click
-    if (currentTheme === "light") {
+    // Apply the changes based on the new state
+    if (isDark) {
+        document.body.classList.add("dark-mode");
         localStorage.setItem("portfolioTheme", "dark");
-        currentTheme = "dark";
+        themeBtn.innerText = "🌞 Light Mode";
     } else {
+        document.body.classList.remove("dark-mode");
         localStorage.setItem("portfolioTheme", "light");
-        currentTheme = "light";
+        themeBtn.innerText = "🌙 Dark Mode";
     }
+    
 });

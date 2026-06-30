@@ -1,0 +1,169 @@
+/* --- Projects Section --- */
+.projects {
+  background-color: #f4f7fc;
+  padding: 35px 46px 80px; 
+  min-height: calc(100vh - 100px);
+}
+body.dark-mode .projects {
+  background-color: #000000;
+}
+
+/* --- Header Styling --- */
+.projects-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.section-label {
+  color: #1f5eff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+body.dark-mode .section-label {
+  color: #2563EB;
+}
+
+.section-title {
+  color: #07142b;
+  font-size: 46px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+body.dark-mode .section-title {
+  color: #FFFFFF;
+}
+
+.blue-text {
+  color: #1f5eff;
+}
+
+/* --- Projects Grid --- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+/* --- Project Card --- */
+.project-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(7, 20, 43, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(31, 94, 255, 0.1);
+}
+
+/* Project Card Dark Mode */
+body.dark-mode .project-card {
+  background-color: #0B0B0B;
+  border: 1px solid #1A1A1A;
+  box-shadow: none;
+}
+
+body.dark-mode .project-card:hover {
+  background-color: #111111;
+  border-color: #2563EB;
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.1);
+}
+
+/* --- Project Content --- */
+.project-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 30px;
+}
+.project-content h3 {
+  color: #07142b;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+body.dark-mode .project-content h3 {
+  color: #FFFFFF;
+}
+.project-content p {
+  color: #56637a;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+body.dark-mode .project-content p {
+  color: #D1D5DB;
+}
+
+/* --- Tech Tags & Links --- */
+.tech-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.tech-tag {
+  background-color: #e8eef7;
+  color: #1f5eff;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+body.dark-mode .tech-tag {
+  background-color: #050505;
+  border: 1px solid #2563EB;
+  color: #ffffff;
+}
+
+.view-link {
+  color: #1f5eff;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: auto;
+  display: inline-block;
+}
+
+body.dark-mode .view-link {
+  color: #ffffff;
+}
+
+body.dark-mode .view-link:hover {
+  color: #3B82F6;
+}
+
+/* =========================================
+   REAL PROJECT IMAGES
+   ========================================= */
+
+.project-image {
+  height: 220px;
+  width: 100%;
+  overflow: hidden; /* Keeps the image perfectly inside the rounded card corners */
+  background-color: #e8eef7; /* Placeholder color while images load */
+}
+
+body.dark-mode .project-image {
+  background-color: #0B0B0B;
+  border-bottom: 1px solid #1A1A1A;
+}
+
+.real-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Forces the image to fill the space without stretching */
+  transition: transform 0.4s ease; /* Prepares a smooth hover effect */
+}
+
+/* Adds a slight zoom effect to the photo when hovering over the card */
+.project-card:hover .real-photo {
+  transform: scale(1.05);
+}

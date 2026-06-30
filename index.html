@@ -1,106 +1,208 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Team Agency Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-</head>
-<body>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/team.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <!-- ANTI-FLASH SCRIPT: Check Karega Theme ko page ko paint karne se phele -->
+    <script>
+      if (localStorage.getItem("portfolioTheme") === "dark") {
+        document.body.classList.add("dark-mode");
+      }
+    </script>
+
     <header class="header">
-        <nav class="navbar">
-            <a href="#home" class="logo">
-                <span class="logo-mark">N</span>
-                <span>TEAM 14</span>
-            </a>
+      <!-- The rest of your navbar code... -->
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">N</span>
+          <span>TEAM 14</span>
+        </a>
 
-            <div class="nav-menu glass-menu" id="navMenu">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#team" class="nav-link">Team</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#process" class="nav-link">Process</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
+        <div class="nav-menu glass-menu" id="navMenu">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
 
-            <div class="nav-controls">
-                <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch dark or light mode">
-                    <span class="theme-icon">☀</span>
-                    <span class="theme-track">
-                        <span class="theme-dot"></span>
-                    </span>
-                    <span class="theme-icon">☾</span>
-                </button>
-                
-                <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </nav>
+        <div class="nav-controls">
+          <button class="theme-btn" id="themeBtn" type="button">
+            🌙 Dark Mode
+          </button>
+
+          <button
+            class="menu-btn"
+            id="menuBtn"
+            type="button"
+            aria-label="Open navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <section class="hero" id="home">
-            <p class="hero-bg">14</p>
+      <section class="team" id="home">
+        <div class="team-header">
+          <p class="team-label">TEAM 14</p>
+          <h2 class="team-title">Meet The Developers Behind The Projects</h2>
+          <p class="team-subtitle">
+            A team of 6 passionate developers creating modern web applications
+            using HTML, CSS and JavaScript.
+          </p>
+        </div>
 
-            <div class="hero-content">
-                <div class="hero-text">
-                    <p class="hero-small">WE ARE</p>
-                    <h1 class="team-name">TEAM <span>14</span></h1>
-                    <h2 class="hero-title">Building Modern JavaScript Solutions</h2>
-                    <div class="line"></div>
-                    <p class="hero-desc">
-                        A team of 6 passionate developers crafting powerful web applications using pure HTML, CSS & JavaScript.
-                    </p>
-
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn primary-btn">
-                            Explore Projects
-                            <span class="btn-icon">&rarr;</span>
-                        </a>
-                        <a href="#projects" class="btn secondary-btn">
-                            View Our Work
-                            <span class="btn-icon">&#8599;</span>
-                        </a>
-                    </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="card-top">
+              <img
+                src="./assets/Profile Dp/Piyush.jpeg"
+                alt="Piyush Dash"
+                class="profile-pic"
+              />
+              <div class="card-info">
+                <h3 class="name">Piyush Dash</h3>
+                <p class="role">JavaScript Developer</p>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
                 </div>
+              </div>
+            </div>
+            <a href="https://github.com/piyushdash0908" class="github-link"
+              >View GitHub &rarr;</a
+            >
+          </div>
 
-                <div class="hero-photo">
-                    <img src="assets/images/team-photo.png" alt="Team members" class="hero-image">
+          <div class="team-card">
+            <div class="card-top">
+              <img
+                src="./assets/Profile Dp/Sai.jpg"
+                alt="Sai Hrudai"
+                class="profile-pic"
+              />
+              <div class="card-info">
+                <h3 class="name">Sai Hrudai</h3>
+                <p class="role">JavaScript Developer</p>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
                 </div>
+              </div>
             </div>
-        </section>
+            <a href="https://github.com/saihrudai-crypto" class="github-link"
+              >View GitHub &rarr;</a
+            >
+          </div>
 
-        <section class="stats">
-            <div class="stat-card">
-                <span class="stat-icon">&lt;/&gt;</span>
-                <h3>6</h3>
-                <p>Developers</p>
+          <div class="team-card">
+            <div class="card-top">
+              <img
+                src="./assets/Profile Dp/Anuttama.jpg"
+                alt="Anuttama MS"
+                class="profile-pic"
+              />
+              <div class="card-info">
+                <h3 class="name">Anuttama MS</h3>
+                <p class="role">JavaScript Developer</p>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
+                </div>
+              </div>
             </div>
+            <a href="https://github.com/Anonymous8Ms" class="github-link"
+              >View GitHub &rarr;</a
+            >
+          </div>
 
-            <div class="stat-card">
-                <span class="stat-icon">&#10020;</span>
-                <h3>6</h3>
-                <p>Projects</p>
+          <div class="team-card">
+            <div class="card-top">
+              <img
+                src="./assets/Profile Dp/Anahadh.jpeg"
+                alt="Anahadh Birdh"
+                class="profile-pic"
+              />
+              <div class="card-info">
+                <h3 class="name">Anahadh Birdh</h3>
+                <p class="role">JavaScript Developer</p>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
+                </div>
+              </div>
             </div>
+            <a href="https://github.com/AnahadhBirdh" class="github-link"
+              >View GitHub &rarr;</a
+            >
+          </div>
 
-            <div class="stat-card">
-                <span class="stat-icon">&gt;_</span>
-                <h3>10K+</h3>
-                <p>Lines of Code</p>
+          <div class="team-card">
+            <div class="card-top">
+              <img
+                src="./assets/Profile Dp/Aditya.png"
+                alt="Aditya Narayan Dash"
+                class="profile-pic"
+              />
+              <div class="card-info">
+                <h3 class="name">Aditya Narayan Dash</h3>
+                <p class="role">JavaScript Developer</p>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
+                </div>
+              </div>
             </div>
+            <a href="https://github.com/AND-adi" class="github-link"
+              >View GitHub &rarr;</a
+            >
+          </div>
 
-            <div class="stat-card">
-                <span class="stat-icon">&#128640;</span>
-                <h3>100%</h3>
-                <p>Dedication</p>
+          <div class="team-card">
+            <div class="card-top">
+              <img
+                src="./assets/Profile Dp/Manish.png"
+                alt="Manish Kuntal"
+                class="profile-pic"
+              />
+              <div class="card-info">
+                <h3 class="name">Manish Kuntal</h3>
+                <p class="role">JavaScript Developer</p>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
+                </div>
+              </div>
             </div>
-        </section>
+            <a href="#" class="github-link">View GitHub &rarr;</a>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="fixed-footer">
+      <p>
+        © 2026 <span style="color: blue">Team 14</span>. All Rights Reserved.
+        <span style="color: blue">♥</span>
+      </p>
+    </footer>
 
     <script src="js/theme.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>
